@@ -35,22 +35,20 @@ On the side, I build with agentic LLM workflows, graph-based pipelines, and syst
 | [**Unified Workspace**](https://github.com/Dev-Chitrang/Productivity-SaaS-Ful-Stack-App) | Self-hosted productivity suite: tasks, notes, calendar, WebRTC audio meetings, whiteboard, and AI meeting analysis | FastAPI · React · PostgreSQL · Redis · Celery · Docker |
 
 ---
-
 ### 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,rust,js,fastapi,flask,postgres,redis,docker,aws,githubactions,grafana&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,rust,js,fastapi,flask,postgres,redis,docker,aws,githubactions,grafana&theme=dark" alt="Tech Stack Icons" />
 </p>
 
-**Languages:** Python · Rust · JavaScript · SQL
-**Backend:** FastAPI · Flask · REST APIs · Celery
-**Databases & Caching:** PostgreSQL · Redis · MSSQL
-**AI & Agent Frameworks:** LangChain · LangGraph · MCP · LlamaIndex · Claude API
-**Cloud & DevOps:** AWS (EC2, RDS, S3, Elastic Beanstalk) · Docker · GitHub Actions · CI/CD
-**Observability:** Grafana · Loki · Promtail · LangSmith
-**Testing & Automation:** Pytest · Playwright
-**ML & Data:** Scikit-learn · Pandas · NumPy · OpenCV · Pillow
-
+- **Languages:** Python · Rust · JavaScript · SQL
+- **Backend:** FastAPI · Flask · REST APIs · Celery
+- **Databases & Caching:** PostgreSQL · Redis · MSSQL
+- **AI & Agent Frameworks:** LangChain · LangGraph · MCP · LlamaIndex · Claude API
+- **Cloud & DevOps:** AWS (EC2, RDS, S3, Elastic Beanstalk) · Docker · GitHub Actions · CI/CD
+- **Observability:** Grafana · Loki · Promtail · LangSmith
+- **Testing & Automation:** Pytest · Playwright
+- **ML & Data:** Scikit-learn · Pandas · NumPy · OpenCV · Pillow
 ---
 
 ### 📊 GitHub Stats
